@@ -43,7 +43,7 @@ namespace MyApplication
     {
         public static void Main(string[] args)
         {
-            Console.WriteLine("Welcome to Tigers Soccer Club".PadLeft(60));
+            Console.WriteLine("Welcome to Tigers Soccer Club - Registration System".PadLeft(65));
             int registrations = ReadIntInRange("Enter the total no of registration:", 1, 100);
             int playersPerRegistration = ReadIntInRange("Enter the number of players per registration:", 1, 4);
             PrintLine();
@@ -134,6 +134,12 @@ namespace MyApplication
             }
             Console.WriteLine($"The player spending most:  {string.Join(", ", most)} (${max:0.00})");
             Console.WriteLine($"The player spending least: {string.Join(", ", least)} (${min:0.00})");
+
+            float total = 0;
+            foreach (Player p in players)
+                total += p.TotalPrice;
+            Console.WriteLine($"Total collected by the club: ${total:0.00}");
+            Console.WriteLine($"Average cost per player:     ${total / players.Count:0.00}");
         }
     }
 }
