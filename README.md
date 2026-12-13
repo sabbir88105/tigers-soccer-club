@@ -1,2 +1,3 @@
-# tigers-soccer-club
-Tigers Soccer Club registration program (C#)
+# Tigers Soccer Club
+C# console program that registers players, calculates fees and prints a summary.
+Run with: dotnet run
